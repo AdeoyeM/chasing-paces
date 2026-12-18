@@ -95,6 +95,24 @@ npm run lint     # Run ESLint
 npm test         # Run Jest tests
 npm test:watch   # Run tests in watch mode
 ```
+## Server API
+
+The app includes a small server, built from Next.js API routes with a Postgres database. It is shared by this website and the [Chasing Paces iOS app](https://github.com/AdeoyeM/chasing-paces-ios).
+
+- **Accounts and profile** - sign up, sign in, preferred unit and music service
+- **Saved goal and run history** - synced across devices
+- **Playlist suggestions** - playlists at your target BPM from Spotify or Apple Music
+- **Strava** - link an account and import recorded runs
+
+It runs locally with no database to install:
+
+```bash
+npm run dev    # the API is at http://localhost:3000/api
+npm test       # runs the component and API tests
+```
+
+See [docs/API.md](docs/API.md) for the endpoints, deployment steps and how to connect Spotify, Apple Music and Strava.
+
 ## Future phases
 For V2 and above, there are plans to implement the following:
 
